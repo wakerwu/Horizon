@@ -1,0 +1,656 @@
+=== 环境自检 2026-12-10T09:46:58Z ===
+python: Python 3.12.16
+uv: uv 0.11.26 (x86_64-unknown-linux-gnu)
+Secret DEEPSEEK 长度: 35
+Secret DEEPSEEK_API_KEY 长度: 0
+结论: Secret 已注入（值不打印）
+
+
+  _    _            _
+ | |  | |          (_)
+ | |__| | ___  _ __ _ ___  ___  _ __
+ |  __  |/ _ \| '__| |_  / / _ \| '_ \
+ | |  | | (_) | |  | |/ / | (_) | | | |
+ |_|  |_|\___/|_|  |_/___| \___/|_| |_|
+
+  AI-Driven Information Aggregation System
+    
+🌅 Horizon - Starting aggregation...
+
+📅 Fetching content since: 2026-12-09 09:47:03
+
+🔍 Fetching from GitHub...
+🔍 Fetching from Hacker News...
+🔍 Fetching from RSS Feeds...
+🔍 Fetching from Reddit...
+🔍 Fetching from Telegram...
+🔍 Fetching from Google News...
+[12/10/26 17:47:03] WARNING  Reddit old HTML request failed for                 
+                             r/MachineLearning: Client error '403 Blocked' for  
+                             url                                                
+                             'https://old.reddit.com/r/MachineLearning/hot/?limi
+                             t=10'                                              
+                             For more information check:                        
+                             https://developer.mozilla.org/en-US/docs/Web/HTTP/S
+                             tatus/403                                          
+                    WARNING  Reddit old HTML returned no posts for              
+                             r/MachineLearning; falling back to JSON            
+                    WARNING  Reddit blocked JSON listing for r/MachineLearning; 
+                             falling back to RSS                                
+   Found 0 items from GitHub
+   Found 60 items from Google News
+      • AOL.com: 1
+      • Aju Press: 1
+      • BigGo Finance: 2
+      • Bloomberg: 1
+      • Bloomberg Law News: 1
+      • Bloomberg.com: 4
+      • Boston Herald: 1
+      • Built In Austin: 1
+      • Business Standard: 1
+      • BusinessToday Malaysia: 1
+      • Businesskorea: 1
+      • CEO Magazyn: 2
+      • CNBC: 2
+      • China Labour Bulletin: 2
+      • Chosunbiz: 3
+      • Coinpaper: 1
+      • KEZI: 1
+      • Kotak Neo: 1
+      • Moneycontrol.com: 1
+      • Moomoo: 1
+      • NBC News: 1
+      • NBC Palm Springs: 1
+      • NPR: 1
+      • Nasdaq: 1
+      • Quantum Zeitgeist: 1
+      • R Street Institute: 1
+      • SiliconANGLE: 1
+      • StratNews Global: 1
+      • THE ELEC, Korea Electronics Industry Media: 2
+      • Taipei Times: 2
+      • The Business Times: 1
+      • The Edge Singapore: 1
+      • The Globe and Mail: 3
+      • The Jerusalem Post: 1
+      • Tom's Hardware: 1
+      • TradingView: 1
+      • Unite.AI: 1
+      • Vietnam.vn: 1
+      • WSJ: 2
+      • Yahoo Finance: 2
+      • news.sbs.co.kr: 1
+      • 联合早报: 1
+      • 조선일보: 2
+      • 파이낸셜뉴스: 1
+[12/10/26 17:47:04] WARNING  Reddit old HTML request failed for r/LocalLLaMA:   
+                             Client error '403 Blocked' for url                 
+                             'https://old.reddit.com/r/LocalLLaMA/hot/?limit=10'
+                             For more information check:                        
+                             https://developer.mozilla.org/en-US/docs/Web/HTTP/S
+                             tatus/403                                          
+                    WARNING  Reddit old HTML returned no posts for r/LocalLLaMA;
+                             falling back to JSON                               
+                    WARNING  Reddit blocked JSON listing for r/LocalLLaMA;      
+                             falling back to RSS                                
+   Found 0 items from Reddit
+   Reddit/r/MachineLearning: HTTPStatusError: Client error '404 Not Found' for 
+url 'https://www.reddit.com/r/MachineLearning/hot/.rss'
+For more information check: 
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+   Reddit/r/LocalLLaMA: HTTPStatusError: Client error '429 Too Many Requests' 
+for url 'https://www.reddit.com/r/LocalLLaMA/hot/.rss'
+For more information check: 
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+   Found 18 items from Telegram
+   Found 28 items from Hacker News
+      • Liriel: 1
+      • OccamsMirror: 1
+      • akka47: 1
+      • benrutter: 1
+      • bigwheels: 1
+      • blackcatsec: 1
+      • ceejayoz: 1
+      • charlieok: 1
+      • elo2000: 1
+      • fbrusch: 1
+      • freakynit: 1
+      • frizlab: 1
+      • geox: 1
+      • giuliomagnifico: 1
+      • goatley: 1
+      • gsky: 1
+      • jbrunclik: 1
+      • jeswin: 1
+      • mikestew: 1
+      • mobiuscog: 1
+      • pierreneter: 1
+      • privacyishuman: 1
+      • tedsanders: 1
+      • testemailfordg2: 1
+      • vquemener: 1
+      • wondersky: 3
+   Found 30 items from RSS Feeds
+      • Hugging Face Blog: 3
+      • Simon Willison: 5
+      • TechCrunch AI: 17
+      • 量子位: 5
+📥 Fetched 136 items from all sources
+
+🔗 Merged 1 cross-source duplicates → 135 unique items
+
+🤖 Analyzing content with AI...
+[12/10/26 17:47:55] ERROR    Error analyzing item telegram:zaihuapd:45690:      
+                             RetryError[<Future at 0x7ee19cfa57c0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item telegram:zaihuapd:45689:      
+                             RetryError[<Future at 0x7ee19cfa69f0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:47:56] ERROR    Error analyzing item                               
+                             google_news:article:b37fb01f65659f38:              
+                             RetryError[<Future at 0x7ee1a4118320 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:47:57] ERROR    Error analyzing item                               
+                             google_news:article:aacb0ce02c794c2a:              
+                             RetryError[<Future at 0x7ee1a4119fa0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:839013d073b25e3b:              
+                             RetryError[<Future at 0x7ee1a43e6630 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:02] ERROR    Error analyzing item                               
+                             google_news:article:ff4bbc2a88c337a2:              
+                             RetryError[<Future at 0x7ee1a40f6990 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:21bb05d79f44448c:              
+                             RetryError[<Future at 0x7ee1a40f4e60 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:03] ERROR    Error analyzing item                               
+                             google_news:article:5eedf2154ce97f6a:              
+                             RetryError[<Future at 0x7ee19cf4d820 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:04] ERROR    Error analyzing item                               
+                             google_news:article:17bb751407485a83:              
+                             RetryError[<Future at 0x7ee1a40f7890 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:b3bbca4a01df8a03:              
+                             RetryError[<Future at 0x7ee1a40f64e0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:09] ERROR    Error analyzing item                               
+                             google_news:article:9cd37d7d6780dc9f:              
+                             RetryError[<Future at 0x7ee1a411b6b0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:8f9b56244d731c3f:              
+                             RetryError[<Future at 0x7ee1a4119940 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:10] ERROR    Error analyzing item                               
+                             google_news:article:d4319601c41cb5f4:              
+                             RetryError[<Future at 0x7ee1a40d92e0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:ccbcadd1a21ddf60:              
+                             RetryError[<Future at 0x7ee1a40d81a0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:11] ERROR    Error analyzing item                               
+                             google_news:article:0c659d5d353e5203:              
+                             RetryError[<Future at 0x7ee1a4119250 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:16] ERROR    Error analyzing item                               
+                             google_news:article:b06a610a4a7f02bc:              
+                             RetryError[<Future at 0x7ee1a6e880e0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:30fbc89bca4067fb:              
+                             RetryError[<Future at 0x7ee1a43fe2d0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:84c73c820029da80:              
+                             RetryError[<Future at 0x7ee1a6bec830 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:17] ERROR    Error analyzing item                               
+                             google_news:article:376e6c9707ffda58:              
+                             RetryError[<Future at 0x7ee1a4414260 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:18] ERROR    Error analyzing item                               
+                             google_news:article:977482c89720ad91:              
+                             RetryError[<Future at 0x7ee19cf3ce60 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:22] ERROR    Error analyzing item                               
+                             google_news:article:e202acbbbfd3e1c9:              
+                             RetryError[<Future at 0x7ee1a4097fb0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:23] ERROR    Error analyzing item                               
+                             google_news:article:cdc509f206f82c83:              
+                             RetryError[<Future at 0x7ee1a4096a20 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:d0ab5c0cf4521cae:              
+                             RetryError[<Future at 0x7ee19cf4e000 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:24] ERROR    Error analyzing item                               
+                             google_news:article:fc9a3775b1893861:              
+                             RetryError[<Future at 0x7ee1a40958e0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:e384d5c836aa57ad:              
+                             RetryError[<Future at 0x7ee1a4119fa0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:29] ERROR    Error analyzing item                               
+                             google_news:article:ca228ec883c44f2b:              
+                             RetryError[<Future at 0x7ee1a41f6d20 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:413d1e417587ecfa:              
+                             RetryError[<Future at 0x7ee1a41f46b0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:30] ERROR    Error analyzing item                               
+                             google_news:article:f484023eee5e7672:              
+                             RetryError[<Future at 0x7ee1a41f55b0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:31] ERROR    Error analyzing item                               
+                             google_news:article:d20558ffdf9bfc89:              
+                             RetryError[<Future at 0x7ee1a6bd6480 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:e5130f698713abdc:              
+                             RetryError[<Future at 0x7ee19cf3e090 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:36] ERROR    Error analyzing item                               
+                             google_news:article:7a7d3a095158d0cb:              
+                             RetryError[<Future at 0x7ee1a44005c0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:758623515ec5f6dc:              
+                             RetryError[<Future at 0x7ee1a44016d0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:37] ERROR    Error analyzing item                               
+                             google_news:article:30ef4c404330f0f6:              
+                             RetryError[<Future at 0x7ee1a4216810 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:5a9b34043783cce7:              
+                             RetryError[<Future at 0x7ee1a43e5010 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:38] ERROR    Error analyzing item                               
+                             google_news:article:0a8a9e6a065dc8bd:              
+                             RetryError[<Future at 0x7ee1a403c9b0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:43] ERROR    Error analyzing item                               
+                             google_news:article:cdede51e86ab19a1:              
+                             RetryError[<Future at 0x7ee1a415a390 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:7fb7ff071586069d:              
+                             RetryError[<Future at 0x7ee1a4158f80 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:79252d34782072f3:              
+                             RetryError[<Future at 0x7ee1a6f01af0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:44] ERROR    Error analyzing item                               
+                             google_news:article:9cbc2d786a3767c5:              
+                             RetryError[<Future at 0x7ee1a4402960 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:45] ERROR    Error analyzing item                               
+                             google_news:article:5ed6ef1880cd7115:              
+                             RetryError[<Future at 0x7ee1a44033e0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:49] ERROR    Error analyzing item                               
+                             google_news:article:b8b7eccf3acc269a:              
+                             RetryError[<Future at 0x7ee1a44010a0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:50] ERROR    Error analyzing item                               
+                             google_news:article:9bf5548091c6cc40:              
+                             RetryError[<Future at 0x7ee1a405d430 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:3e12d8617d18754a:              
+                             RetryError[<Future at 0x7ee1a40aac30 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:51] ERROR    Error analyzing item                               
+                             google_news:article:16d3974d7aa04708:              
+                             RetryError[<Future at 0x7ee19cf064b0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:395de99f5e1f55bf:              
+                             RetryError[<Future at 0x7ee19cf4e750 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:56] ERROR    Error analyzing item                               
+                             google_news:article:33827943149ae094:              
+                             RetryError[<Future at 0x7ee19cf3c290 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:be04ec28fe0ed78d:              
+                             RetryError[<Future at 0x7ee1a43e43b0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:57] ERROR    Error analyzing item                               
+                             google_news:article:3008f31baed9248f:              
+                             RetryError[<Future at 0x7ee1a43e5490 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:c73db56392dd0348:              
+                             RetryError[<Future at 0x7ee1a6d48b30 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:48:58] ERROR    Error analyzing item                               
+                             google_news:article:924375d21100608c:              
+                             RetryError[<Future at 0x7ee1a44179e0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:49:03] ERROR    Error analyzing item                               
+                             google_news:article:92227570e8beb3f6:              
+                             RetryError[<Future at 0x7ee1a6ede7b0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:7f7fa40a241619ca:              
+                             RetryError[<Future at 0x7ee19cfa4e60 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:49:04] ERROR    Error analyzing item                               
+                             google_news:article:68153d88c70f52c1:              
+                             RetryError[<Future at 0x7ee19cfa5400 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:d6ac4216f72b6112:              
+                             RetryError[<Future at 0x7ee1a41eb560 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:49:05] ERROR    Error analyzing item                               
+                             google_news:article:35367ed08ac7c0b6:              
+                             RetryError[<Future at 0x7ee1a4118c20 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:49:10] ERROR    Error analyzing item                               
+                             google_news:article:50e817d01eb4fca9:              
+                             RetryError[<Future at 0x7ee1a40f7440 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:a2c03928d167b9d9:              
+                             RetryError[<Future at 0x7ee1a6d5bbf0 state=finished
+                             raised APIStatusError>]                            
+                    ERROR    Error analyzing item                               
+                             google_news:article:9f1bf4bb867cf7f6:              
+                             RetryError[<Future at 0x7ee1a42b1f40 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:49:11] ERROR    Error analyzing item                               
+                             google_news:article:d9d9d80abbbb4e14:              
+                             RetryError[<Future at 0x7ee1a42b3fe0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:49:12] ERROR    Error analyzing item                               
+                             google_news:article:3476801a02e373eb:              
+                             RetryError[<Future at 0x7ee1a6d48bc0 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:49:16] ERROR    Error analyzing item                               
+                             google_news:article:ac28573b09251722:              
+                             RetryError[<Future at 0x7ee1a415b980 state=finished
+                             raised APIStatusError>]                            
+[12/10/26 17:49:17] ERROR    Error analyzing item                               
+                             google_news:article:115c786768e59b0d:              
+                             RetryError[<Future at 0x7ee1a411a720 state=finished
+                             raised APIStatusError>]                            
+
+🤖 Analyzed 135 items with AI
+
+⭐️ Selected 21 items with profile filters
+
+  dedup: AI call failed (Error code: 402 - {'error': {'message': 'Insufficient 
+Balance (request_id: da728972-87ea-47ea-b552-e6fde24d15e4)', 'type': 
+'insufficient_balance_error', 'param': None, 'code': 
+'insufficient_balance_error'}}), skipping
+⚖️ Balanced digest selected 20/21 items
+      • other: 20/unlimited
+
+      • hackernews/@zaihuapd: 1
+      • hackernews/bigwheels: 1
+      • hackernews/freakynit: 1
+      • hackernews/geox: 1
+      • hackernews/giuliomagnifico: 1
+      • hackernews/goatley: 1
+      • hackernews/jbrunclik: 1
+      • hackernews/mikestew: 1
+      • hackernews/wondersky: 1
+      • rss/Simon Willison: 2
+      • rss/TechCrunch AI: 4
+      • rss/量子位: 1
+      • telegram/@zaihuapd: 4
+
+📚 Enriching with background knowledge...
+[12/10/26 17:49:24] ERROR    Error enriching item telegram:zaihuapd:45674: Error
+                             code: 402 - {'error': {'message': 'Insufficient    
+                             Balance (request_id:                               
+                             c3d26977-73b0-4589-b5ef-e30bc0957a4d)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item hackernews:story:50825254:    
+                             Error code: 402 - {'error': {'message':            
+                             'Insufficient Balance (request_id:                 
+                             15b85f80-e400-43b4-8e11-d08bbd10d0f0)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item hackernews:story:50832741:    
+                             Error code: 402 - {'error': {'message':            
+                             'Insufficient Balance (request_id:                 
+                             a471741c-a6c6-4618-a46d-1ae66f8abdcb)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item hackernews:story:50833479:    
+                             Error code: 402 - {'error': {'message':            
+                             'Insufficient Balance (request_id:                 
+                             74aba586-3f46-489a-bcdb-4089e639e725)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item telegram:zaihuapd:45681: Error
+                             code: 402 - {'error': {'message': 'Insufficient    
+                             Balance (request_id:                               
+                             6c673ac7-1cc8-4c4d-b05a-c167b687e0cb)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+[12/10/26 17:49:29] ERROR    Error enriching item hackernews:story:50826766:    
+                             Error code: 402 - {'error': {'message':            
+                             'Insufficient Balance (request_id:                 
+                             822e0133-6861-468b-a100-f41e173cc0fa)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item hackernews:story:50828924:    
+                             Error code: 402 - {'error': {'message':            
+                             'Insufficient Balance (request_id:                 
+                             26d9ba35-7876-4a3d-b32b-ee01756d0f13)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item hackernews:story:50823377:    
+                             Error code: 402 - {'error': {'message':            
+                             'Insufficient Balance (request_id:                 
+                             2dbef064-4c43-4c8c-ac49-469b2a0148e9)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item hackernews:story:50828791:    
+                             Error code: 402 - {'error': {'message':            
+                             'Insufficient Balance (request_id:                 
+                             f26cc402-6a1d-4a7f-97ee-cd91fba6f51e)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+[12/10/26 17:49:30] ERROR    Error enriching item hackernews:story:50826435:    
+                             Error code: 402 - {'error': {'message':            
+                             'Insufficient Balance (request_id:                 
+                             09ba7ba4-5bc0-4784-b106-55f48a0caf13)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+[12/10/26 17:49:35] ERROR    Error enriching item                               
+                             rss:techcrunch.com_category_artificial-intelligence
+                             _feed_:fd5f81ec7e6c6235: Error code: 402 -         
+                             {'error': {'message': 'Insufficient Balance        
+                             (request_id:                                       
+                             87761d17-8f2d-4551-9c57-43629003d98d)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item                               
+                             rss:simonwillison.net_atom_everything_:bdc4caaf08bc
+                             9b9b: Error code: 402 - {'error': {'message':      
+                             'Insufficient Balance (request_id:                 
+                             cec873d3-bc87-47a7-b68c-2f2e591993f7)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item hackernews:story:50825328:    
+                             Error code: 402 - {'error': {'message':            
+                             'Insufficient Balance (request_id:                 
+                             49481c05-b228-421c-9511-285bcc017e86)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item                               
+                             rss:simonwillison.net_atom_everything_:636c24a29654
+                             ccb3: Error code: 402 - {'error': {'message':      
+                             'Insufficient Balance (request_id:                 
+                             b0cfee35-3338-43e7-ad67-bc8ae2181ef6)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item                               
+                             rss:techcrunch.com_category_artificial-intelligence
+                             _feed_:3e16356c0c26c500: Error code: 402 -         
+                             {'error': {'message': 'Insufficient Balance        
+                             (request_id:                                       
+                             dc90190a-7e0b-4e60-ab84-a3464dc42ad9)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+[12/10/26 17:49:41] ERROR    Error enriching item                               
+                             rss:techcrunch.com_category_artificial-intelligence
+                             _feed_:36c47b4270728a6a: Error code: 402 -         
+                             {'error': {'message': 'Insufficient Balance        
+                             (request_id:                                       
+                             34d295a6-7e72-4d26-ab7d-421b5d0b7e4c)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item                               
+                             rss:techcrunch.com_category_artificial-intelligence
+                             _feed_:a5cbef993a09f0ec: Error code: 402 -         
+                             {'error': {'message': 'Insufficient Balance        
+                             (request_id:                                       
+                             5d8ae752-b62a-4104-bcb6-3d2b06cea598)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item telegram:zaihuapd:45682: Error
+                             code: 402 - {'error': {'message': 'Insufficient    
+                             Balance (request_id:                               
+                             453f8ddb-354b-4ee2-a3b8-2972b1928786)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item telegram:zaihuapd:45684: Error
+                             code: 402 - {'error': {'message': 'Insufficient    
+                             Balance (request_id:                               
+                             dc28f45d-9052-4e6e-816e-440510b9d9e6)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+                    ERROR    Error enriching item                               
+                             rss:www.qbitai.com_feed:dfe7e778e91468bc: Error    
+                             code: 402 - {'error': {'message': 'Insufficient    
+                             Balance (request_id:                               
+                             d282e2f3-b358-4651-9663-971ae06b8c14)', 'type':    
+                             'insufficient_balance_error', 'param': None,       
+                             'code': 'insufficient_balance_error'}}             
+
+   Enriched 0/20 items
+   Skipped 20 items after enrichment failed: hackernews:story:50825254, 
+telegram:zaihuapd:45674, telegram:zaihuapd:45681, hackernews:story:50832741, 
+hackernews:story:50833479, hackernews:story:50823377, hackernews:story:50826766,
+hackernews:story:50828791, hackernews:story:50828924, hackernews:story:50826435,
+hackernews:story:50825328, 
+rss:simonwillison.net_atom_everything_:636c24a29654ccb3, 
+rss:simonwillison.net_atom_everything_:bdc4caaf08bc9b9b, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:fd5f81ec7e6c6235, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:3e16356c0c26c500, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:36c47b4270728a6a, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:a5cbef993a09f0ec, 
+rss:www.qbitai.com_feed:dfe7e778e91468bc, telegram:zaihuapd:45682, 
+telegram:zaihuapd:45684
+
+❌ Error: Enrichment failed for all 20 selected items: 
+hackernews:story:50825254, telegram:zaihuapd:45674, telegram:zaihuapd:45681, 
+hackernews:story:50832741, hackernews:story:50833479, hackernews:story:50823377,
+hackernews:story:50826766, hackernews:story:50828791, hackernews:story:50828924,
+hackernews:story:50826435, hackernews:story:50825328, 
+rss:simonwillison.net_atom_everything_:636c24a29654ccb3, 
+rss:simonwillison.net_atom_everything_:bdc4caaf08bc9b9b, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:fd5f81ec7e6c6235, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:3e16356c0c26c500, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:36c47b4270728a6a, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:a5cbef993a09f0ec, 
+rss:www.qbitai.com_feed:dfe7e778e91468bc, telegram:zaihuapd:45682, 
+telegram:zaihuapd:45684
+
+❌ Fatal error: Enrichment failed for all 20 selected items: 
+hackernews:story:50825254, telegram:zaihuapd:45674, telegram:zaihuapd:45681, 
+hackernews:story:50832741, hackernews:story:50833479, hackernews:story:50823377,
+hackernews:story:50826766, hackernews:story:50828791, hackernews:story:50828924,
+hackernews:story:50826435, hackernews:story:50825328, 
+rss:simonwillison.net_atom_everything_:636c24a29654ccb3, 
+rss:simonwillison.net_atom_everything_:bdc4caaf08bc9b9b, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:fd5f81ec7e6c6235, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:3e16356c0c26c500, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:36c47b4270728a6a, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:a5cbef993a09f0ec, 
+rss:www.qbitai.com_feed:dfe7e778e91468bc, telegram:zaihuapd:45682, 
+telegram:zaihuapd:45684
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/runner/work/Horizon/Horizon/src/main.py:124 in main                    │
+│                                                                              │
+│   121 │   │   │   sys.exit(2)                                                │
+│   122 │   │                                                                  │
+│   123 │   │   orchestrator = HorizonOrchestrator(config, storage, console=co │
+│ ❱ 124 │   │   asyncio.run(orchestrator.run(force_hours=window))              │
+│   125 │                                                                      │
+│   126 │   except KeyboardInterrupt:                                          │
+│   127 │   │   console.print(f"\n[yellow]{icons['warning']} Interrupted by us │
+│                                                                              │
+│ /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py:19 │
+│ 5 in run                                                                     │
+│                                                                              │
+│   192 │   │   │   "asyncio.run() cannot be called from a running event loop" │
+│   193 │                                                                      │
+│   194 │   with Runner(debug=debug, loop_factory=loop_factory) as runner:     │
+│ ❱ 195 │   │   return runner.run(main)                                        │
+│   196                                                                        │
+│   197                                                                        │
+│   198 def _cancel_all_tasks(loop):                                           │
+│                                                                              │
+│ /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py:11 │
+│ 8 in run                                                                     │
+│                                                                              │
+│   115 │   │                                                                  │
+│   116 │   │   self._interrupt_count = 0                                      │
+│   117 │   │   try:                                                           │
+│ ❱ 118 │   │   │   return self._loop.run_until_complete(task)                 │
+│   119 │   │   except exceptions.CancelledError:                              │
+│   120 │   │   │   if self._interrupt_count > 0:                              │
+│   121 │   │   │   │   uncancel = getattr(task, "uncancel", None)             │
+│                                                                              │
+│ /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/base_events.p │
+│ y:691 in run_until_complete                                                  │
+│                                                                              │
+│    688 │   │   if not future.done():                                         │
+│    689 │   │   │   raise RuntimeError('Event loop stopped before Future comp │
+│    690 │   │                                                                 │
+│ ❱  691 │   │   return future.result()                                        │
+│    692 │                                                                     │
+│    693 │   def stop(self):                                                   │
+│    694 │   │   """Stop running the event loop.                               │
+│                                                                              │
+│ /home/runner/work/Horizon/Horizon/src/orchestrator.py:316 in run             │
+│                                                                              │
+│    313 │   │   │   # 6. Search related stories + enrich with background know │
+│    314 │   │   │   enrichment_result = await self.enrich_items(important_ite │
+│    315 │   │   │   if enrichment_result.status == "failure":                 │
+│ ❱  316 │   │   │   │   raise RuntimeError(                                   │
+│    317 │   │   │   │   │   f"Enrichment failed for all {len(important_items) │
+│    318 │   │   │   │   │   + ", ".join(enrichment_result.failed_ids)         │
+│    319 │   │   │   │   )                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RuntimeError: Enrichment failed for all 20 selected items: 
+hackernews:story:50825254, telegram:zaihuapd:45674, telegram:zaihuapd:45681, 
+hackernews:story:50832741, hackernews:story:50833479, hackernews:story:50823377,
+hackernews:story:50826766, hackernews:story:50828791, hackernews:story:50828924,
+hackernews:story:50826435, hackernews:story:50825328, 
+rss:simonwillison.net_atom_everything_:636c24a29654ccb3, 
+rss:simonwillison.net_atom_everything_:bdc4caaf08bc9b9b, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:fd5f81ec7e6c6235, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:3e16356c0c26c500, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:36c47b4270728a6a, 
+rss:techcrunch.com_category_artificial-intelligence_feed_:a5cbef993a09f0ec, 
+rss:www.qbitai.com_feed:dfe7e778e91468bc, telegram:zaihuapd:45682, 
+telegram:zaihuapd:45684
