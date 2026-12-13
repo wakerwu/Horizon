@@ -30,6 +30,26 @@
         "username": "karpathy",
         "enabled": true,
         "profile": "ai-creator"
+      },
+      {
+        "type": "user_events",
+        "username": "simonw",
+        "enabled": true,
+        "profile": "ai-creator"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "huggingface",
+        "repo": "transformers",
+        "enabled": true,
+        "profile": "ai-creator"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "vllm-project",
+        "repo": "vllm",
+        "enabled": true,
+        "profile": "ai-creator"
       }
     ],
     "hackernews": {
@@ -62,23 +82,30 @@
         "profile": "ai-creator"
       },
       {
-        "name": "GitHub Trending - Daily",
-        "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
-        "enabled": true,
-        "category": "github-trending",
-        "profile": "ai-creator"
-      },
-      {
         "name": "量子位",
         "url": "https://www.qbitai.com/feed",
         "enabled": true,
         "category": "ai-news",
         "profile": "ai-creator",
         "content_extractor": "trafilatura"
+      },
+      {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "enabled": true,
+        "category": "ai-news",
+        "profile": "ai-creator"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://lobste.rs/rss",
+        "enabled": true,
+        "category": "ai-community",
+        "profile": "ai-creator"
       }
     ],
     "reddit": {
-      "enabled": true,
+      "enabled": false,
       "subreddits": [
         {
           "subreddit": "MachineLearning",
@@ -120,6 +147,28 @@
       "country": "US",
       "max_results": 60,
       "category": "ai-news",
+      "profile": "ai-creator"
+    },
+    "ossinsight": {
+      "enabled": true,
+      "period": "past_24_hours",
+      "languages": [
+        "All"
+      ],
+      "keywords": [
+        "ai",
+        "llm",
+        "agent",
+        "gpt",
+        "model",
+        "diffusion",
+        "rag",
+        "mcp",
+        "transformer"
+      ],
+      "min_stars": 20,
+      "max_items": 15,
+      "category": "github-trending",
       "profile": "ai-creator"
     }
   },
