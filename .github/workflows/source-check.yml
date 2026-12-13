@@ -1,0 +1,26 @@
+name: Source Check (diagnostic, no publish)
+
+# 只做体检：拉一批候选源，打印 HTTP 状态 + 条目数 + 最新一条时间。
+# 不写日报、不发布、不碰 docs/。用于排查 Reddit / GitHub / RSS 源挂掉的问题。
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.26"
+      - name: Install dependencies
+        run: uv sync
+      - name: Probe sources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          uv run python .github/scripts/source_check.py
