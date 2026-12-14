@@ -39,11 +39,11 @@ def newest(entries):
     return None
 
 
-def probe_mirrors(client):
+async def probe_mirrors(client):
     print("-- Reddit 镜像候选 --")
     for name, url in MIRRORS:
         try:
-            r = client.get(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            r = await client.get(url, headers={"User-Agent": UA, "Accept": "*/*"})
             if r.status_code != 200:
                 print(f"  {name:20s} HTTP {r.status_code}")
                 continue
@@ -72,7 +72,7 @@ async def main():
           f"ossinsight={'开' if getattr(cfg.ossinsight, 'enabled', False) else '关'}\n")
 
     async with httpx.AsyncClient(timeout=45.0, follow_redirects=True) as client:
-        probe_mirrors(client)
+        await probe_mirrors(client)
         rss = await RSSScraper(cfg.rss, client).fetch(since)
         show("RSS（生产配置）", rss)
         if cfg.github:
